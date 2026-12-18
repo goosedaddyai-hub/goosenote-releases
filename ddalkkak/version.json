@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.3",
   "url": "https://raw.githubusercontent.com/goosedaddyai-hub/goosenote-releases/main/ddalkkak/SpellDdalkkak.exe",
-  "sha256": "118012843bdbcbbe319e005e12fb39e6d41a3a04b6b3d3177cb371686bb6fe8e",
-  "notes": "자동 업데이트 지원, 배포자 표기(거위아빠)"
+  "sha256": "76b45b34022b3b8a68172b4739834c6488eca8e9ac40776612ce7c4ac6b881a0",
+  "notes": "멀티 AI 키(Claude·GPT·Gemini), 말투 체크·드래그+사투리(경상·전라·이북), 매운맛 양념·백틱 토글, A/B창 포커스 유지, 속도 개선"
 }
