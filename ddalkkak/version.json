@@ -1,6 +1,6 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "url": "https://raw.githubusercontent.com/goosedaddyai-hub/goosenote-releases/main/ddalkkak/SpellDdalkkak.exe",
-  "sha256": "71621cee43007861389182195cbe582f2e0b247977d7c22d360ff7d3e266a592",
-  "notes": "A/B창 자동취소 40초를 키 누를 때마다 리셋"
+  "sha256": "caccf07387909d196690e22f28b8e7c528022924c36b38f6c106bf36548619bf",
+  "notes": "말투 드래그 순서변경 정확도 개선(아래로 끌 때 한칸 어긋나던 것)"
 }
