@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "url": "https://raw.githubusercontent.com/goosedaddyai-hub/goosenote-releases/main/ddalkkak/SpellDdalkkak.exe",
-  "sha256": "7e33bc3a0a4d1d6b31e2e6f75e0a53ee491717b974870b10266ca55e86025f29",
-  "notes": "설정창 열려있을 때 Space로 글자 지워지던 버그 수정, 떠있던 A/B창 자동 정리, 타임아웃 40초"
+  "sha256": "d81fc8ac14c4bff3cee90600d0afe94ab89cc335793c6007318f5820fc5b6f30",
+  "notes": "A/B창 떠있을 때 다른 창 누르거나 최소화하면 자동 취소"
 }
