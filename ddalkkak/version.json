@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "url": "https://raw.githubusercontent.com/goosedaddyai-hub/goosenote-releases/main/ddalkkak/SpellDdalkkak.exe",
-  "sha256": "d81fc8ac14c4bff3cee90600d0afe94ab89cc335793c6007318f5820fc5b6f30",
-  "notes": "A/B창 떠있을 때 다른 창 누르거나 최소화하면 자동 취소"
+  "sha256": "71621cee43007861389182195cbe582f2e0b247977d7c22d360ff7d3e266a592",
+  "notes": "A/B창 자동취소 40초를 키 누를 때마다 리셋"
 }
