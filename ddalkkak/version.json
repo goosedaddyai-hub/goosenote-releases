@@ -1,6 +1,6 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "url": "https://raw.githubusercontent.com/goosedaddyai-hub/goosenote-releases/main/ddalkkak/SpellDdalkkak.exe",
-  "sha256": "caccf07387909d196690e22f28b8e7c528022924c36b38f6c106bf36548619bf",
-  "notes": "말투 드래그 순서변경 정확도 개선(아래로 끌 때 한칸 어긋나던 것)"
+  "sha256": "ef5b674d3e7fb1cad81433a5502d99ce7824f3a03bd7c72057d922e4c34d5ad8",
+  "notes": "보고서체: 구어·속어를 업무 표현으로 순화 + 바꾸지 않을 단어(업무 용어) 설정 + 비교창에 새로 바뀐 표현 노란 표시"
 }
