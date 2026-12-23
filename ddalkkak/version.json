@@ -1,6 +1,6 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "url": "https://raw.githubusercontent.com/goosedaddyai-hub/goosenote-releases/main/ddalkkak/SpellDdalkkak.exe",
-  "sha256": "ef5b674d3e7fb1cad81433a5502d99ce7824f3a03bd7c72057d922e4c34d5ad8",
-  "notes": "보고서체: 구어·속어를 업무 표현으로 순화 + 바꾸지 않을 단어(업무 용어) 설정 + 비교창에 새로 바뀐 표현 노란 표시"
+  "sha256": "d564269f5f774e72900021407ca6d538ec8d392580048dea778d1d37de699ba2",
+  "notes": "카카오톡 업데이트 대응: 채팅창에서 \"채팅 프로그램이 아니라서 드래그하라\"고 뜨던 문제 수정"
 }
